@@ -1,0 +1,25 @@
+diff --git a/res/io.mgba.mGBA.metainfo.xml.in b/res/io.mgba.mGBA.metainfo.xml.in
+index b4fdd55de..b998931c8 100644
+--- a/res/io.mgba.mGBA.metainfo.xml.in
++++ b/res/io.mgba.mGBA.metainfo.xml.in
+@@ -13,6 +13,20 @@
+     <p xml:lang="es">mGBA es un emulador para juegos de Game Boy Advance. Su objetivo es ser más rápido y más preciso que muchos emuladores de Game Boy Advance existentes, además de añadir funciones que otros emuladores no tienen. También es compatible con juegos de Game Boy y Game Boy Color.</p>
+     <p xml:lang="zh_CN">mGBA 是一个运行 Game Boy Advance 游戏的模拟器。mGBA 的目标是比众多现有的 Game Boy Advance 模拟器更快、更准确，并增加其他模拟器所缺少的功能。mGBA 还支持 Game Boy 和 Game Boy Color 游戏。</p>
+   </description>
++  <screenshots>
++    <screenshot type="default">
++      <image>https://raw.githubusercontent.com/flathub/io.mgba.mGBA/master/screenshots/1.png</image>
++      <caption>mGBA main window</caption>
++    </screenshot>
++    <screenshot>
++      <image>https://raw.githubusercontent.com/flathub/io.mgba.mGBA/master/screenshots/2.png</image>
++      <caption>Game window</caption>
++    </screenshot>
++    <screenshot>
++      <image>https://raw.githubusercontent.com/flathub/io.mgba.mGBA/master/screenshots/3.png</image>
++      <caption>Settings window</caption>
++    </screenshot>
++  </screenshots>
+   @APPSTREAM_RELEASES@
+   <url type="homepage">https://mgba.io</url>
+   <url type="bugtracker">https://github.com/mgba-emu/mgba/issues</url>

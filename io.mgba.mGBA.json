@@ -2,7 +2,7 @@
     "app-id": "io.mgba.mGBA",
     "runtime": "org.kde.Platform",
     "sdk": "org.kde.Sdk",
-    "runtime-version": "5.15-25.08",
+    "runtime-version": "6.11",
     "command": "mgba-qt",
     "cleanup": [
         "/bin/mgba",
@@ -27,30 +27,24 @@
             "name": "mgba",
             "buildsystem": "cmake-ninja",
             "config-opts": [
-                "-DCMAKE_AR=/usr/bin/gcc-ar",
-                "-DCMAKE_NM=/usr/bin/gcc-nm",
-                "-DCMAKE_RANLIB=/usr/bin/gcc-ranlib",
                 "-DCMAKE_BUILD_TYPE=None",
-                "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
                 "-DUSE_EPOXY=OFF"
-            ],
-            "build-commands": [
-                "install -Dm644 io.mgba.mGBA.metainfo.xml -t /app/share/metainfo/"
             ],
             "sources": [
                 {
-                    "type": "archive",
-                    "url": "https://github.com/mgba-emu/mgba/archive/0.10.5.tar.gz",
-                    "sha256": "91d6fbd32abcbdf030d58d3f562de25ebbc9d56040d513ff8e5c19bee9dacf14",
+                    "type": "git",
+                    "url": "https://github.com/mgba-emu/mgba.git",
+                    "tag": "0.11.0",
+                    "commit": "d93e4449b8b2ed334e70bd1eb629d3a4484851cb",
+                    "disable-shallow-clone": true,
                     "x-checker-data": {
-                        "type": "anitya",
-                        "project-id": 141675,
-                        "url-template": "https://github.com/mgba-emu/mgba/archive/$version.tar.gz"
+                        "type": "github",
+                        "repo": "mgba-emu/mgba"
                     }
                 },
                 {
-                    "type": "file",
-                    "path": "io.mgba.mGBA.metainfo.xml"
+                    "type": "patch",
+                    "path": "metainfo-screenshots.patch"
                 }
             ]
         }
