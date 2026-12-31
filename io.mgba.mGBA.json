@@ -7,6 +7,8 @@
     "cleanup": [
         "/bin/mgba",
         "/include",
+        "/lib/cmake",
+        "/lib/pkgconfig",
         "/share/doc",
         "/share/man"
     ],
@@ -23,6 +25,26 @@
     ],
     "modules": [
         "shared-modules/lua5.4/lua-5.4.json",
+        {
+            "name": "json-c",
+            "buildsystem": "cmake-ninja",
+            "config-opts": [
+                "-DBUILD_STATIC_LIBS=OFF",
+                "-DBUILD_TESTING=OFF"
+            ],
+            "sources": [
+                {
+                    "type": "git",
+                    "url": "https://github.com/json-c/json-c.git",
+                    "tag": "json-c-0.19-20260627",
+                    "commit": "aa716cd8d663c976b99b0f30f102ee1d8ef63146",
+                    "x-checker-data": {
+                        "type": "github",
+                        "repo": "json-c/json-c"
+                    }
+                }
+            ]
+        },
         {
             "name": "mgba",
             "buildsystem": "cmake-ninja",
