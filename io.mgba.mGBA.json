@@ -1,17 +1,9 @@
 {
     "app-id": "io.mgba.mGBA",
     "runtime": "org.kde.Platform",
-    "sdk": "org.kde.Sdk",
     "runtime-version": "6.12",
+    "sdk": "org.kde.Sdk",
     "command": "mgba-qt",
-    "cleanup": [
-        "/bin/mgba",
-        "/include",
-        "/lib/cmake",
-        "/lib/pkgconfig",
-        "/share/doc",
-        "/share/man"
-    ],
     "finish-args": [
         "--device=all",
         "--filesystem=host:rw",
@@ -22,6 +14,14 @@
         "--share=network",
         "--system-talk-name=org.freedesktop.UPower",
         "--talk-name=org.freedesktop.ScreenSaver"
+    ],
+    "cleanup": [
+        "/bin/mgba",
+        "/include",
+        "/lib/cmake",
+        "/lib/pkgconfig",
+        "/share/doc",
+        "/share/man"
     ],
     "modules": [
         "shared-modules/lua5.4/lua-5.4.json",
