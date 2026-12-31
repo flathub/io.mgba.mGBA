@@ -5,7 +5,9 @@
     "sdk": "org.kde.Sdk",
     "command": "mgba-qt",
     "finish-args": [
-        "--device=all",
+        "--device=dri",
+        "--device-if=all:!has-input-device",
+        "--device=input",
         "--filesystem=host:rw",
         "--socket=pulseaudio",
         "--socket=fallback-x11",
