@@ -30,6 +30,9 @@
                 "-DCMAKE_BUILD_TYPE=None",
                 "-DUSE_EPOXY=OFF"
             ],
+            "post-install": [
+                "mv $FLATPAK_DEST/share/doc/mGBA/licenses $FLATPAK_DEST/share/licenses/$FLATPAK_ID/mgba"
+            ],
             "sources": [
                 {
                     "type": "git",
